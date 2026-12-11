@@ -1,0 +1,17 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+# Formulario que sale al pulsar el botón "Deploy to Netlify"
+[template.environment]
+  NOTION_TOKEN = "Token de tu conexion de Notion (empieza por ntn_ o secret_)"
+  GRID_KEY = "Una clave inventada por ti, larga, solo letras y numeros"
+
+# Permite insertar el widget dentro de Notion y evita que Google lo indexe
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "frame-ancestors 'self' https://*.notion.so https://*.notion.site https://*.notion.com https://notion.so https://notion.site"
+    X-Robots-Tag = "noindex, nofollow"
+    Referrer-Policy = "no-referrer"
+    Cache-Control = "no-store"

@@ -1,0 +1,7 @@
+{
+  "name": "grid-notion",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Preview de tu feed de Instagram dentro de Notion (cuadrícula, bio, destacadas y reordenar).",
+  "type": "module"
+}
